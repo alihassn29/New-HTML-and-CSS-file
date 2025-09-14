@@ -1,0 +1,510 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: sans-serif;
+}
+.container {
+  width: 112rem;
+  margin-inline: auto;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  margin: 3rem 0 2rem 0;
+  align-items: center;
+  margin-bottom: 8rem;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 4rem;
+}
+
+.nav-item:link,
+.nav-item:visited {
+  font-size: 1.4rem;
+  color: #6c7275;
+  text-decoration: none;
+}
+
+.nav-item:hover,
+.nav-item:active {
+  color: #141718;
+}
+
+.header-icons {
+  display: flex;
+  gap: 1.6rem;
+}
+
+.top-heading {
+  font-size: 5.4rem;
+  font-weight: 500;
+  line-height: 5.8rem;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.pages {
+  display: flex;
+  justify-content: center;
+  gap: 3.2rem;
+  margin-bottom: 8rem;
+}
+
+.cart-page {
+  display: flex;
+  gap: 1.6rem;
+  align-items: center;
+  width: 25.6rem;
+  padding-bottom: 2.6rem;
+}
+.cart-page img {
+  width: 4rem;
+  height: 4rem;
+  stroke: #b1b5c3;
+}
+
+.cart-page1 {
+  border-bottom: 2px solid #38cb89;
+}
+.cart-page2 {
+  border-bottom: 2px solid #141718;
+}
+.page-1 {
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 600;
+  color: #38cb89;
+}
+
+.page-2 {
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 600;
+  color: #b1b5c3;
+}
+.page-3 {
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 600;
+  color: #b1b5c3;
+}
+
+/* 
+*********************
+  CHECKOUT FORM AND SUMMARY
+            
+**********************  */
+
+.checkout-section {
+  display: flex;
+  gap: 6.4rem;
+}
+
+.form-section {
+  width: 64.3rem;
+  /* height: 37.2rem; */
+  padding: 4rem 2.4rem;
+  border: 1px solid #6c7275;
+  border-radius: 9px;
+  margin-bottom: 2.4rem;
+}
+
+h6 {
+  font-size: 2rem;
+  line-height: 2.8rem;
+  font-weight: 500;
+  color: #000;
+  margin-bottom: 2.4rem;
+}
+.name-section {
+  display: flex;
+  gap: 2.4rem;
+  margin-bottom: 2.4rem;
+}
+form label {
+  display: block;
+  font-size: 1.2rem;
+  line-height: 1.2rem;
+  font-weight: 700;
+  color: #6c7275;
+  margin-bottom: 1.2rem;
+}
+form input,
+form select {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 400;
+  color: #6c7275;
+  border: 1px solid #6c7275;
+  border-radius: 9px;
+  outline: none;
+  margin-bottom: 2.4rem;
+}
+form input:last-child {
+  margin-bottom: 0%;
+}
+
+.first-last-name {
+  width: 28.5rem;
+  padding: 0.7rem 1rem;
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 400;
+  color: #6c7275;
+  border: 1px solid #6c7275;
+  border-radius: 9px;
+  outline: none;
+}
+
+.checkmark {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: 0;
+}
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+.checkbox p {
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 2.6rem;
+  color: #6c7275;
+}
+
+.payment-method {
+  border: 1px solid #6c7275;
+  border-radius: 9px;
+  padding: 2rem;
+
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #6c7275;
+
+  outline: none;
+  margin-bottom: 2.4rem;
+}
+
+.payment-method input {
+  width: fit-content;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #6c7275;
+  align-items: center;
+  margin-bottom: 0%;
+
+  outline: none;
+}
+
+.checkout-summary {
+  width: 41.3rem;
+  /* height: 86.2rem; */
+  padding: 1.6rem 2.4rem;
+  border: 1px solid #6c7275;
+  border-radius: 9px;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid #e8ecef;
+  margin-bottom: 2.4rem;
+}
+.order-details {
+  margin-left: -40%;
+}
+
+.summary img {
+  display: block;
+}
+.summary span {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 2.2rem;
+  color: #141718;
+  margin-bottom: 0.7rem;
+}
+
+.color-property {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2rem;
+  color: #6c7275;
+  margin-bottom: 0.7rem;
+}
+.summary button {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  border: 1px solid #6c7275;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.summary button:hover {
+  background-color: rgba(108, 114, 117, 0.358);
+}
+
+.prices {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2rem;
+
+  margin-bottom: 0.7rem;
+  color: #121212;
+}
+.checkout-summary input {
+  width: 25.8rem;
+  padding: 1.5rem 1rem;
+  border: 1px solid #6c7275;
+  border-radius: 9px;
+  margin-bottom: 2.4rem;
+}
+.apply-btn {
+  width: 9rem;
+  font-size: 1.6rem;
+  line-height: 2.8rem;
+  font-weight: 500;
+  background-color: #000;
+  color: #fff;
+  padding: 0.8rem 1rem;
+  border-radius: 9px;
+  margin-left: 1.2rem;
+  cursor: pointer;
+}
+.apply-btn:hover {
+  background-color: #757272;
+}
+
+.coupon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e8ecef;
+}
+.coupon-code {
+  margin-left: -25%;
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 400;
+  color: #141718;
+}
+.coupon-discount {
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 600;
+  color: #38cb89;
+}
+
+.shipment-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e8ecef;
+}
+.shipment-info p {
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 400;
+  color: #141718;
+}
+
+footer {
+  background-color: #141718;
+  color: #e8ecef;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8rem;
+  margin-bottom: 8rem;
+}
+.footer-logo {
+  display: flex;
+  gap: 2rem;
+}
+footer p {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2.2rem;
+}
+footer nav {
+  display: flex;
+  gap: 4rem;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2.2rem;
+}
+
+.footer-nav-item {
+  color: #e8ecef;
+  text-decoration: none;
+}
+
+.privacy-policy {
+  display: flex;
+  justify-content: space-between;
+  padding: 3.2rem 0;
+  border-top: 1px solid #6c7275;
+}
+.privacy-policy span {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 2rem;
+}
+.privacy-term {
+  display: flex;
+  gap: 2rem;
+}
+
+.privacy-terms {
+  display: flex;
+  gap: 1rem;
+}
+
+.privacy-terms span {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 2rem;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* MEDIA QUERIES */
+
+/* rem and em do NOT depend on html font-size in media queries! Instead, 1rem = 1em = 16px */
+
+/**************************/
+/* BELOW 704px (mobile screen) */
+/**************************/
+@media (max-width: 44em) {
+  .nav-bar {
+    display: none;
+  }
+  .container {
+    width: 90%;
+  }
+  .header-icons img {
+    width: 2rem;
+    height: 2rem;
+  }
+  .top-heading {
+    width: 100%;
+  }
+  .pages {
+    width: 100%;
+  }
+  .cart-page2 {
+    width: 100%;
+  }
+  .cart-page1 {
+    display: none;
+  }
+  .page-3 {
+    display: none;
+  }
+  .checkout-section {
+    display: block;
+  }
+  .checkout-form {
+    width: 100%;
+  }
+  .form-section {
+    width: 100%;
+  }
+  .form-section input {
+    width: 100%;
+  }
+
+  .checkbox {
+    width: 100%;
+  }
+  .checkbox input {
+    width: 4rem;
+    height: 2rem;
+  }
+  .checkbox p {
+    width: 100%;
+  }
+  .payment-method {
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+  }
+  .payment-method input {
+    width: 2rem;
+  }
+
+  .checkout-summary {
+    width: 100%;
+  }
+  .input-btn {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    margin-bottom: 1.6rem;
+  }
+  .checkout-summary input {
+    width: 70%;
+    margin-bottom: 0;
+  }
+  .apply-btn {
+    width: 30%;
+    padding: 0;
+  }
+  footer {
+    width: 100%;
+  }
+  .footer-top {
+    flex-direction: column;
+  }
+  .footer-logo {
+    width: 100%;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 2rem;
+  }
+
+  footer nav {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .privacy-policy {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    padding-bottom: 4rem;
+  }
+  .privacy-term {
+    flex-direction: column;
+    margin-bottom: 2rem;
+  }
+  .logo-privacy span {
+    font-size: 1.2rem;
+    line-height: 2rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    height: auto;
+  }
+  .privacy-terms {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}

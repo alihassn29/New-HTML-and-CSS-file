@@ -1,0 +1,353 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: sans-serif;
+}
+.container {
+  width: 112rem;
+  margin-inline: auto;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  margin: 3rem 0 2rem 0;
+  align-items: center;
+  margin-bottom: 8rem;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 4rem;
+}
+
+.nav-item:link,
+.nav-item:visited {
+  font-size: 1.4rem;
+  color: #6c7275;
+  text-decoration: none;
+}
+
+.nav-item:hover,
+.nav-item:active {
+  color: #141718;
+}
+
+.header-icons {
+  display: flex;
+  gap: 1.6rem;
+}
+
+.top-heading {
+  font-size: 5.4rem;
+  font-weight: 500;
+  line-height: 5.8rem;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.pages {
+  display: flex;
+  justify-content: center;
+  gap: 3.2rem;
+  margin-bottom: 8rem;
+}
+
+.cart-page {
+  display: flex;
+  gap: 1.6rem;
+  align-items: center;
+  width: 25.6rem;
+  padding-bottom: 2.6rem;
+}
+.cart-page img {
+  width: 4rem;
+  height: 4rem;
+  stroke: #b1b5c3;
+}
+
+.cart-page1 {
+  border-bottom: 2px solid #38cb89;
+}
+.cart-page2 {
+  border-bottom: 2px solid #38cb89;
+}
+.cart-page3 {
+  border-bottom: 2px solid #141718;
+}
+.page-1 {
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 600;
+  color: #38cb89;
+}
+
+.page-2 {
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 600;
+  color: #38cb89;
+}
+.page-3 {
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  font-weight: 600;
+  color: #141718;
+}
+
+.ordercomplete {
+  width: 73.8rem;
+  padding: 8rem 9.6rem;
+  margin-inline: auto;
+  text-align: center;
+  box-shadow: 0 1.8rem 2.8rem 1.8rem rgba(18, 18, 18, 0.0502);
+  margin-bottom: 8rem;
+}
+.ordercomplete h5 {
+  font-size: 2.8rem;
+  line-height: 3.4rem;
+  font-weight: 500;
+  color: #6c7275;
+  margin-bottom: 1.6rem;
+}
+
+.ordercomplete h2 {
+  width: 49.2rem;
+  font-size: 4rem;
+  font-weight: 500;
+  line-height: 4.4rem;
+  color: #23262f;
+  margin-bottom: 4rem;
+}
+
+.order-img {
+  display: flex;
+  gap: 4rem;
+  justify-content: center;
+  margin-bottom: 4rem;
+}
+
+.order {
+  display: flex;
+  gap: 3.2rem;
+  justify-content: center;
+}
+.order-text {
+  width: 12rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 2.2rem;
+  color: #6c7275;
+  margin-bottom: 2rem;
+}
+.order-text:last-child {
+  height: 0;
+  margin-bottom: 0;
+}
+.order-details {
+  width: 11.8rem;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 2.2rem;
+  color: #141718;
+  margin-bottom: 2rem;
+}
+.order-details:last-child {
+  height: 0;
+  margin-bottom: 0rem;
+}
+
+.ordercomplete button {
+  font-size: 1.6rem;
+  line-height: 2.8rem;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #000;
+  padding: 1rem 3rem;
+  border-radius: 8rem;
+  margin: 4rem 0;
+  cursor: pointer;
+}
+.ordercomplete button:hover {
+  color: #e4e2e2;
+  background-color: #000000a1;
+}
+
+footer {
+  background-color: #141718;
+  color: #e8ecef;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 8rem;
+  margin-bottom: 8rem;
+}
+.footer-logo {
+  display: flex;
+  gap: 2rem;
+}
+footer p {
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2.2rem;
+}
+footer nav {
+  display: flex;
+  gap: 4rem;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 2.2rem;
+}
+
+.footer-nav-item {
+  color: #e8ecef;
+  text-decoration: none;
+}
+
+.privacy-policy {
+  display: flex;
+  justify-content: space-between;
+  padding: 3.2rem 0;
+  border-top: 1px solid #6c7275;
+}
+.privacy-term {
+  display: flex;
+  gap: 2rem;
+}
+.privacy-policy span {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 2rem;
+}
+
+.privacy-terms {
+  display: flex;
+  gap: 1rem;
+}
+
+.privacy-terms span {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 2rem;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* MEDIA QUERIES */
+
+/* rem and em do NOT depend on html font-size in media queries! Instead, 1rem = 1em = 16px */
+
+/**************************/
+/* BELOW 704px (mobile screen) */
+/**************************/
+@media (max-width: 44em) {
+  .nav-bar {
+    display: none;
+  }
+  .container {
+    width: 90%;
+  }
+  .header-icons img {
+    width: 2rem;
+    height: 2rem;
+  }
+  .top-heading {
+    width: 100%;
+  }
+  .pages {
+    width: 100%;
+  }
+  .cart-page1,
+  .cart-page2 {
+    display: none;
+  }
+  .cart-page3 {
+    width: 100%;
+  }
+  .ordercomplete {
+    width: 100%;
+    text-align: start;
+    padding: 0;
+  }
+  .ordercomplete h5 {
+    font-size: 1.6rem;
+    line-height: 2.6rem;
+    font-weight: 600;
+  }
+  .ordercomplete h2 {
+    width: 55%;
+    font-size: 3.4rem;
+    line-height: 3.8rem;
+    font-weight: 600;
+  }
+  .order {
+    width: 100%;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+  .order-text {
+    display: block;
+    width: 100%;
+    margin: 0;
+  }
+
+  .order-details {
+    display: block;
+    width: 100%;
+    text-align: start;
+    margin: 0;
+  }
+  .ordercomplete button {
+    width: 100%;
+  }
+  footer {
+    width: 100%;
+  }
+  .footer-top {
+    flex-direction: column;
+  }
+  .footer-logo {
+    width: 100%;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 2rem;
+  }
+
+  footer nav {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .privacy-policy {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    padding-bottom: 4rem;
+  }
+  .privacy-term {
+    flex-direction: column;
+    margin-bottom: 2rem;
+  }
+  .logo-privacy span {
+    font-size: 1.2rem;
+    line-height: 2rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    height: auto;
+  }
+  .privacy-terms {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout</title>
+    <link href="checkout.page.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="top-header">
+        <img src="svgs/elegant-logo.svg" alt="elegant-logo" />
+
+        <nav class="nav-bar">
+          <a class="nav-item" href="home.page.html">Home</a>
+          <a class="nav-item" href="shop.page.html">Shop </a>
+          <a class="nav-item" href="product.page.html">Product</a>
+          <a class="nav-item" href="contact.page.html">Contact Us</a>
+        </nav>
+        <div class="header-icons">
+          <img src="svgs/search.svg" alt="search icon" />
+          <img src="svgs/profile.svg" alt="profile icon" />
+          <img src="svgs/shopping bag.svg" alt="shopping bag icon" />
+          <img src="svgs/2.svg" alt="no 2 icon" />
+        </div>
+      </div>
+      <h1 class="top-heading">Check Out</h1>
+      <div class="pages">
+        <div class="cart-page cart-page1">
+          <img src="svgs/green click.svg" alt="green color click in picture" />
+          <p class="page-p page-1">Shopping cart</p>
+        </div>
+        <div class="cart-page cart-page2">
+          <img src="svgs/number2.svg" alt="two number write in  black circle" />
+          <p class="page-p page-2">Checkout details</p>
+        </div>
+        <div class="cart-page">
+          <img
+            src="svgs/number3-silver.svg"
+          />
+          <p class="page-p page-3">Order complete</p>
+        </div>
+      </div>
+      <div class="checkout-section">
+        <div class="checkout-form">
+          <div class="form-section">
+            <h6>Contact Infomation</h6>
+            <form>
+              <div class="name-section">
+                <div>
+                  <label for="first">FIRST Name</label>
+                  <input
+                    class="first-last-name"
+                    id="first"
+                    type="name"
+                    placeholder="First name"
+                  />
+                </div>
+                <div>
+                  <label for="last">LAST Name</label>
+                  <input
+                    class="first-last-name"
+                    id="last"
+                    type="name"
+                    placeholder="Last name"
+                  />
+                </div>
+              </div>
+
+              <label>Phone Number</label>
+              <input type="contact" placeholder="Phone Number" />
+              <label>Email address</label>
+              <input type="email" placeholder="Email address" />
+            </form>
+          </div>
+          <div class="form-section">
+            <h6>Shipping Address</h6>
+            <form>
+              <label>Street Address *</label>
+              <input type="address" placeholder="Street Address " />
+              <label>Country *</label>
+              <select>
+                <option>Pakistan</option>
+                <option>Turkey</option>
+                <option>USA</option>
+                <option>Australia</option>
+              </select>
+
+              <label>Town / City *</label>
+              <input type="address" placeholder="Town / City  " />
+              <div class="name-section">
+                <div>
+                  <label for="state">State</label>
+                  <input
+                    class="first-last-name"
+                    id="state"
+                    type="name"
+                    placeholder="State"
+                  />
+                </div>
+                <div>
+                  <label for="zipcode">Zip Code</label>
+                  <input
+                    class="first-last-name"
+                    id="zipcode"
+                    type="code"
+                    placeholder="Zip Code"
+                  />
+                </div>
+              </div>
+              <div class="checkbox">
+                <input class="checkmark" type="checkbox" />
+                <p>Use a different billing address (optional)</p>
+              </div>
+            </form>
+          </div>
+          <div class="form-section">
+            <h6>Payment method</h6>
+            <form>
+              <label class="payment-method" for="payment">
+                <input name="payment" id="payment" type="radio" />
+                <span>Pay by Card Credit</span>
+              </label>
+              <label class="payment-method" for="payment-type">
+                <input name="payment" id="payment-type" type="radio" />
+                <span>Paypal</span>
+              </label>
+
+              <label>Card Number</label>
+              <input type="code" placeholder="123 123 123" />
+              <div class="name-section">
+                <div>
+                  <label for="date">Expiration date</label>
+                  <input
+                    class="first-last-name"
+                    id="date"
+                    type="date"
+                    placeholder="MM/YY"
+                  />
+                </div>
+                <div>
+                  <label for="code">CVC</label>
+                  <input
+                    class="first-last-name"
+                    id="code"
+                    type="code"
+                    placeholder="CVC code"
+                  />
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="checkout-summary">
+          <h6>Order summary</h6>
+          <div class="summary">
+            <img src="img/black table.png" alt="black color table in picture" />
+            <div class="order-details">
+              <span>Tray table</span>
+              <p class="color-property">Color Black</p>
+              <button>- 02 +</button>
+            </div>
+
+            <p class="prices"><strong>$38.00</strong></p>
+          </div>
+          <div class="summary">
+            <img src="img/red-table.png" alt="red color table in picture" />
+            <div class="order-details">
+              <span>Tray table</span>
+              <p class="color-property">Color Red</p>
+              <button>- 02 +</button>
+            </div>
+
+            <p class="prices"><strong>$38.00</strong></p>
+          </div>
+          <div class="summary">
+            <img
+              src="img/table-lamp.png"
+              alt=" lamp in  in picture"
+              width="80px"
+              height="96px"
+            />
+            <div class="order-details">
+              <span>Tray table</span>
+              <p class="color-property">Color Gold</p>
+              <button>- 01 +</button>
+            </div>
+
+            <p class="prices"><strong>$39.00</strong></p>
+          </div>
+          <div class="input-btn">
+
+            
+            <input type="text" placeholder="Input" />
+            <button class="apply-btn">Apply</button>
+          </div>
+
+          <div class="coupon">
+            <img src="svgs/ticket.svg" alt="ticket icon" />
+            <p class="coupon-code">JenkateMW</p>
+            <p class="coupon-discount">-$25.00 [Remove]</p>
+          </div>
+          <div class="shipment-info">
+            <p>Shipping</p>
+            <p><strong>Free</strong></p>
+          </div>
+          <div class="shipment-info">
+            <p>Subtotal</p>
+            <p><strong>$99.00</strong></p>
+          </div>
+          <div class="shipment-info">
+            <p><strong>Total</strong></p>
+            <p><strong>$234.00</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+     <footer>
+      <div class="container footer-section">
+        <div class="footer-top">
+          <div class="footer-logo">
+            <img src="svgs/3legant..png" alt="elegent" />
+          
+      
+            <p>Gift & Decoration Store</p>
+          </div>
+          <div class="footer-nav">
+            <nav>
+              <a class="footer-nav-item" href="home.page.html">Home</a>
+              <a class="footer-nav-item" href="shop.page.html">Shop </a>
+              <a class="footer-nav-item" href="product.page.html">Product</a>
+              <a class="footer-nav-item" href="contact.page.html">Contact Us</a>
+            </nav>
+          </div>
+        </div>
+        <div class="privacy-policy">
+          <div class="privacy-term">
+            <span>Copyright&copy;2023 3legant. All rights reserved</span>
+  
+          <div class="privacy-terms">
+            <span class="privacy">Privacy Policy</span>
+
+            <span c">Terms of Use</span>
+          </div>
+          </div>
+          <div class="footer-icons">
+            <img src="svgs/instagram.svg" alt="instagram-logo" />
+            <img src="svgs/facebook.svg" alt="facebook-logo" />
+            <img src="svgs/youtube.svg" alt="youtube logo" />
+          </div>
+        </div>
+      </div>
+  </body>
+</html>

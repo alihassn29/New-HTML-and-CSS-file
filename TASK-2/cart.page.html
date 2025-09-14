@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add to Cart Page</title>
+    <link href="cart.page.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="top-header">
+        <img src="svgs/elegant-logo.svg" alt="elegant-logo" />
+
+        <nav class="nav-bar">
+          <a class="nav-item" href="home.page.html">Home</a>
+          <a class="nav-item" href="shop.page.html">Shop </a>
+          <a class="nav-item" href="product.page.html">Product</a>
+          <a class="nav-item" href="contact.page.html">Contact Us</a>
+        </nav>
+        <div class="header-icons">
+          <img src="svgs/search.svg" alt="search icon" />
+          <img src="svgs/profile.svg" alt="profile icon" />
+          <img src="svgs/shopping bag.svg" alt="shopping bag icon" />
+          <img src="svgs/2.svg" alt="no 2 icon" />
+        </div>
+      </div>
+      <h1 class="top-heading">Cart</h1>
+      <div class="pages">
+        <div class="cart-page cart-page1">
+          <img src="svgs/number1.svg" alt="one number write in  black circle" />
+          <p class="page-p page-1">Shopping cart</p>
+        </div>
+        <div class="cart-page">
+          <img
+            src="svgs/number2-silver.svg"
+            alt="two number write in  black circle"
+          />
+          <p class="page-p page-2">Checkout details</p>
+        </div>
+        <div class="cart-page cart-page3">
+          <img
+            src="svgs/number3-silver.svg"
+            alt="three number write in  black circle"
+          />
+          <p class="page-p page-3">Order complete</p>
+        </div>
+      </div>
+      <div class="cart">
+        <table>
+          <thead class="thead">
+            <tr>
+              <th>Product</th>
+              <th class="thead-items">Quantity</th>
+              <th  class="thead-items">Price</th>
+              <th  class="thead-items">Subtotal</th>
+            </tr>
+          </thead>
+          <tr>
+            <th>
+              <div class="product">
+                <img
+                  src="img/black table.png"
+                  alt="black color try table in picture"
+                  width="80ox"
+                  height="96px"
+                />
+                <div>
+                  <span>Tray Table</span>
+
+                  <p>Color: Black</p>
+                  <div class="close-tag">
+                    <img src="svgs/close.svg" alt="close icon" />
+                    <p>Remove</p>
+                    <!-- <div class="plus-btn">
+                      <button>-</button>
+                      <p>01</p>
+                      <button>+</button>
+                    </div> -->
+                  </div>
+                  <div class="plus-btn">
+                      <button>-</button>
+                      <p>02</p>
+                      <button>+</button>
+                    </div>
+                </div>
+              </div>
+            </th>
+
+            <td>
+              <div class="number-of-items">
+                <button>-</button>
+                      <p>01</p>
+                      <button>+</button>
+                      </div>
+            </td>
+            <td>
+              <div>
+                <p class="price">$19.00</p>
+              </div>
+            </td>
+            <td>
+              <p class="price subtotal-price">$38.00</p>
+            </td>
+          </tr>
+          <tr>
+            <th>
+              <div class="product">
+                <img
+                  src="img/red-table.png"
+                  alt="black color try table in picture"
+                  width="80ox"
+                  height="96px"
+                />
+                <div>
+                  <span>Tray Table</span>
+
+                  <p>Color: Red</p>
+                  <div class="close-tag">
+                    <img src="svgs/close.svg" alt="close icon" />
+                    <p>Remove</p>
+                  </div>
+                  <div class="plus-btn">
+                      <button>-</button>
+                      <p>02</p>
+                      <button>+</button>
+                    </div>
+                </div>
+              </div>
+            </th>
+
+            <td>
+              <div class="number-of-items">
+<button>-</button>
+                      <p>02</p>
+                      <button>+</button>
+              </div>
+            </td>
+            <td>
+              <div>
+                <p class="price">$19.00</p>
+              </div>
+            </td>
+            <td>
+              <p class="price subtotal-price">$38.00</p>
+            </td>
+          </tr>
+          <tr>
+            <th>
+              <div class="product">
+                <img
+                  src="img/table-lamp.png"
+                  alt="black color try table in picture"
+                  width="80ox"
+                  height="96px"
+                />
+                <div>
+                  <span>Table Lamp</span>
+
+                  <p>Color: Gold</p>
+                  <div class="close-tag">
+                    <img src="svgs/close.svg" alt="close icon" />
+                    <p>Remove</p>
+                  </div>
+                  <div class="plus-btn">
+                      <button>-</button>
+                      <p>02</p>
+                      <button>+</button>
+                    </div>
+                </div>
+              </div>
+            </th>
+
+            <td>
+              <div class="number-of-items">
+               <button>-</button>
+                      <p>01</p>
+                      <button>+</button>
+              </div>
+            </td>
+            <td>
+              <div>
+                <p class="price">$39.00</p>
+              </div>
+            </td>
+            <td>
+              <p class="price subtotal-price">$39.00</p>
+            </td>
+          </tr>
+        </table>
+        <div class="cart-summary">
+          <h6>Cart summary</h6>
+          <!-- <div class="price-estimate"> -->
+          <label id="click">
+            <div class="price-estimate">
+              <input name="price_estimate" for="click" type="radio" />
+
+              <p class="free-shipping">Free shipping</p>
+
+              <p class="shipping-price">$0.00</p>
+            </div>
+          </label>
+
+          <div>
+            <label id="cli">
+              <div class="price-estimate">
+                <input name="price_estimate" for="cli" type="radio" />
+                <p class="ex-shipping" for="radio">Express shipping</p>
+                <p class="shipping-price">+$15.00</p>
+              </div>
+            </label>
+          </div>
+          <div>
+            <label id="cl">
+              <div class="price-estimate">
+                <input name="price_estimate" for="cl" type="radio" />
+                <p class="pick-shipping" for="radio">Pick Up</p>
+                <p class="shipping-price">%21.00</p>
+              </div>
+            </label>
+          </div>
+          <div class="subtotal-price">
+            <p class="subtotal">Subtotal</p>
+            <p class="subtotal-p">$1234.00</p>
+          </div>
+          <div class="total-price">
+            <p class="total">Total</p>
+            <p class="total">$1345.00</p>
+          </div>
+          <a class="checkout-btn" href="checkout.page.html">Checkout</a>
+        </div>
+        <!-- <p class="subtotal"></p> -->
+      </div>
+      <span class="coupon">Have a coupon?</span>
+      <p class="code-for-discount">
+        Add your code for an instant cart discount
+      </p>
+      <form div class="coupon-apply">
+        <input class="apply-coupon" type="email" placeholder="Coupon Code" />
+        <img src="svgs/coupon.svg" />
+      </form>
+    </div>
+    <footer>
+      <div class="container footer-section">
+        <div class="footer-top">
+          <div class="footer-logo">
+            <img src="svgs/3legant..png" alt="elegent" />
+          
+          
+            <p>Gift & Decoration Store</p>
+          </div>
+          <div class="footer-nav">
+            <nav>
+              <a class="footer-nav-item" href="home.page.html">Home</a>
+              <a class="footer-nav-item" href="shop.page.html">Shop </a>
+              <a class="footer-nav-item" href="product.page.html">Product</a>
+              <a class="footer-nav-item" href="contact.page.html">Contact Us</a>
+            </nav>
+          </div>
+        </div>
+        <div class="privacy-policy">
+          <div class="privacy-term">
+            <span>Copyright&copy;2023 3legant. All rights reserved</span>
+          
+          <div class="privacy-terms">
+            <span class="privacy">Privacy Policy</span>
+
+            <span c">Terms of Use</span>
+          </div>
+          </div>
+          <div class="footer-icons">
+            <img src="svgs/instagram.svg" alt="instagram-logo" />
+            <img src="svgs/facebook.svg" alt="facebook-logo" />
+            <img src="svgs/youtube.svg" alt="youtube logo" />
+          </div>
+        </div>
+      </div>
+  </body>
+</html>
